@@ -12,7 +12,7 @@ If you are a contributor or have been involved in maintenance of any Open source
 
 ### How to add a Project ?
 
-Just edit the **Projects** table below using the [edit link](https://github.com/pythonindia/inpycon2020/wiki/PyCon-India-2020-Devsprint/_edit) to add your Project.
+Just edit the **Projects** table below using the [edit link](https://github.com/pythonindia/inpycon2020/wiki/PyCon-India-2020-Devsprint/_edit) to add your Project. Also fill [this form]() to provide your contact details.
 
 _Note: You need to be logged into your GitHub account to edit the page_
 
