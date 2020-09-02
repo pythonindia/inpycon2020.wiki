@@ -12,9 +12,6 @@ If you are a contributor or have been involved in the maintenance of any Open So
 
 ### How to add a Project?
 
-Just edit the **Projects** table below using the [edit link](https://github.com/pythonindia/inpycon2020/wiki/PyCon-India-2020-Devsprint/_edit) to add your Project. Also, fill [this form](https://forms.gle/eSfoKRX4qJ3gqNeG7) to provide your contact details.
+Just edit the **Projects** table below using the [edit link](https://github.com/pythonindia/inpycon2020/wiki/List-of-PyCon-India-2020-Projects/_edit) to add your Project following the pattern. Also, fill [this form](https://forms.gle/eSfoKRX4qJ3gqNeG7) to provide your contact details.
 
 _Note: You need to be logged into your GitHub account to edit the page_
-
-Project Name/Logo | Description | Maintainer/Contributor Details | Project links | Setup instructions link if any |
--------------|-------------|--------------------------------|---------------|--------------------------------|
