@@ -1,3 +1,3 @@
 Project Name/Logo | Description | Maintainer/Contributor Details | Project links | Setup instructions link if any |
 -------------|-------------|--------------------------------|---------------|--------------------------------|
-project name| project description | project contributor | project link | project setup link |
+IntelOwl    | Open Source Intelligence, or OSINT solution to get threat intelligence data about a specific file, an IP or a domain from a single API at scale | Eshaan Bansal ([github](https://github.com/eshaan7), [twitter](https://twitter.com/mask0fmydisguis)) | [GitHub](https://github.com/intelowlproject/IntelOwl) | [Installation.md](https://intelowl.readthedocs.io/en/latest/Installation.html), [Contribution.md](https://intelowl.readthedocs.io/en/latest/Contribute.html)
